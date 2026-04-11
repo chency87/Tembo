@@ -1,0 +1,8 @@
+[book]
+title = "Tembo"
+authors = ["chency87"]
+language = "en"
+src = "docs/src"
+
+[build]
+build-dir = "docs/book"

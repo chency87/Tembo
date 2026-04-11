@@ -5,9 +5,10 @@ reviewable, and aligned with the project layout.
 
 ## Project Structure
 
-- `src/`: Python package source.
-- `tests/`: Python tests.
-- `pyproject.toml`: Python project metadata.
+- `Cargo.toml`: Rust workspace manifest.
+- `Cargo.lock`: Rust dependency lockfile.
+- `crates/tembo-core/`: Core indexing, rendering, diagnostics, and query engine code.
+- `crates/tembo-cli/`: CLI wrapper over `tembo-core`.
 - `docs/`: Human documentation, decisions, onboarding, and reference notes.
 - `scripts/`: Repeatable local automation.
 - `.agents/shared.md`: Shared instructions used across agent tools.
@@ -288,7 +289,6 @@ reading all files every time.
 - [ ] Check for similar existing features
 - [ ] Review recent commits for patterns
 - [ ] Create plan in `.agents/plans/`
-- [ ] Get plan approved before coding
 
 ### After Completing Any Feature
 - [ ] Run full 8-perspective assessment

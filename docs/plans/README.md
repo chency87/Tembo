@@ -1,5 +1,7 @@
-# Deprecated Location
+# Architecture Notes
 
-Plans now live in `.agents/plans/`.
+This folder is for human-facing architecture notes that still matter outside the agent workflow.
 
-Keep this folder only if you intentionally want a human-facing mirror or migration note.
+- [tembo_srd.md](/workspaces/tembo/docs/plans/tembo_srd.md) is the current architecture/status note for Tembo.
+
+Implementation plans used during active work live in `.agents/plans/`.

@@ -23,3 +23,6 @@ target/
 .codex
 .gemini
 .opencode
+
+vault/
+target/

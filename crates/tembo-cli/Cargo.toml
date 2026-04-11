@@ -1,0 +1,18 @@
+[package]
+name = "tembo-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+clap = { version = "4.5.50", features = ["derive"] }
+tokio = { version = "1.48.0", features = ["macros", "rt-multi-thread"] }
+tembo-agent = { path = "../tembo-agent" }
+tembo-core = { path = "../tembo-core" }
+tiny_http = "0.12.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+urlencoding = "2.1"
+
+[dev-dependencies]
+tempfile = "3.23.0"
